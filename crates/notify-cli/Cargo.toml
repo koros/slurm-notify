@@ -38,7 +38,7 @@ base64 = { version = "=0.23.1", default-features = false, features = ["std"] }
 email-encoding = "=0.4.3"
 idna_adapter = "=1.2.2"
 # Loopback TLS fixtures generated in memory; no checked-in private keys.
-rcgen = { version = "=0.14.10", default-features = false, features = ["ring"] }
+rcgen = { version = "=0.14.12", default-features = false, features = ["ring"] }
 # Explicit formatting dependency version for reproducible private TLS fixtures.
 powerfmt = { version = "=0.2.1", default-features = false }
 
